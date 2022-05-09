@@ -1,1 +1,0 @@
-KATA 8 Solutions and benchmarks
