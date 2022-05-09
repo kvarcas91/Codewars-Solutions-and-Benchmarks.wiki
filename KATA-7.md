@@ -4,3 +4,4 @@
 * [Complementary DNA](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/ComplementaryDNA.md)
 * [Make a Function That Does Arithmetic!](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/MakeFunctionThatDoesArithmetic.md)
 * [Mumbling](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/Mumbling.md)
+* [String Ends With](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/StringEndsWith.md)
