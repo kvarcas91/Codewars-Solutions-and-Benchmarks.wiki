@@ -1,1 +1,1 @@
-soon..
+* [Two Sum](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata6/Benchmarks/TwoSum.md)
