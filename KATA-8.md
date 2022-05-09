@@ -1,1 +1,1 @@
-* [String Repeat](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/StringRepeat%20Benchmark.md)
+* [String Repeat](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringRepeat%20Benchmark.md)
