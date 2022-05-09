@@ -1,0 +1,1 @@
+* [Check the Exam](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/CheckTheExam.md)
