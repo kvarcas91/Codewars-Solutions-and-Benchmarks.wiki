@@ -2,6 +2,7 @@
 * [Check Same Case](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/CheckSameCase.md)
 * [Find Multiples of a Number](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/FindMultiplesOfNumber.md)
 * [Hello, Name or World!](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/HelloNameOrWorld.md)
+* [If You Can't Sleep, Just Count Sheep](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/IfYouCantSleeJustCountSheep.md)
 * [Returning Strings](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/ReturningStrings.md)
 * [String Cleaning](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringCleaning.md)
 * [String Repeat](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringRepeat%20Benchmark.md)
