@@ -3,3 +3,4 @@
 * [Returning Strings](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/ReturningStrings.md)
 * [Cat Years, Dog Years](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/CatYearsDogYears.md)
 * [Hello, Name or World!](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/HelloNameOrWorld.md)
+* [String Cleaning](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringCleaning.md)
