@@ -4,4 +4,5 @@
 * [Returning Strings](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/ReturningStrings.md)
 * [String Cleaning](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringCleaning.md)
 * [String Repeat](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringRepeat%20Benchmark.md)
+* [Stringy Strings](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/StringyString.md)
 * [Sum without highest and lowest number](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata8/Benchmarks/SumWithoutHighestAndLowest.md)
