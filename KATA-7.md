@@ -6,3 +6,4 @@
 * [Mumbling](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/Mumbling.md)
 * [Sort Numbers](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/SortNumbers.md)
 * [String Ends With](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/StringEndsWith.md)
+* [Summing a Number's Digits](https://github.com/kvarcas91/Codewars-Solutions-and-Benchmarks/blob/master/Bench/Kata7/Benchmarks/SummingNumberDigits.md)
